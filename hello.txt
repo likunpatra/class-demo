@@ -1,7 +1,0 @@
-print("hello")
-print("likun patra")
-<<<<<<< HEAD
-
-=======
-likun patra and rajat
->>>>>>> 886595431cf23b2b11f6ab786de7f918d0f69b3a
